@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Night Mode",
+  "version": "1.0.0",
+  "description": "Un bouton et un raccourci pour basculer Zotero en mode nuit, PDF compris.",
+  "homepage_url": "https://github.com/Metaljisawa/Zotero-Night-Mode",
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "applications": {
+    "zotero": {
+      "id": "zotero-night-mode@metaljisawa.github.io",
+      "update_url": "https://raw.githubusercontent.com/Metaljisawa/Zotero-Night-Mode/main/updates.json",
+      "strict_min_version": "7.0",
+      "strict_max_version": "11.*"
+    }
+  }
+}
